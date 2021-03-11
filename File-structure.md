@@ -16,6 +16,7 @@ Such that the file structure will look like the following:
       two.py
     callbacks.py
     main.py
+```
 
 ## Preferable, if possible
 _Within each component folder folder, there's a collection of `.py`, `.css`, `.js` files that contain all logic and styling specifically for that component_
