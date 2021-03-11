@@ -1,17 +1,21 @@
-In order to maintain a maintainable and extensible file structure we will opt for a file structure where components are collected in a single `./components/` folder.
-Within this folder, there is a folder that contains `.py`, `.css`, `.js`, and so on for each component.
+In order to maintain a maintainable and extensible file structure we will opt for a file structure where components are collected in a `./components/` folder, with the python files.
+Looking at the Dash guide [Adding CSS & JS and Overriding the Page-Load Template](https://dash.plotly.com/external-resources), adding custom local `.css` and `.js` is done by simply placing those files in `./assets/`.
 
 Such that the file structure will look like the following:
 ```
 ./
+  assets/
+    one.css
+    one.js
+    two.css
+    two.js
   components/
     one/
-      one.css
-      one.js
       one.py
     two/
-      two.css
-      two.js
       two.py
     callbacks.py
     main.py
+
+## Preferable, if possible
+_Within each component folder folder, there's a collection of `.py`, `.css`, `.js` files that contain all logic and styling specifically for that component_
