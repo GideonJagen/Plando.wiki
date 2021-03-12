@@ -4,18 +4,16 @@ Looking at the Dash guide [Adding CSS & JS and Overriding the Page-Load Template
 Such that the file structure will look like the following:
 ```
 ./
+  callbacks.py
+  app.py
   assets/
     one.css
     one.js
     two.css
     two.js
   components/
-    one/
-      one.py
-    two/
-      two.py
-    callbacks.py
-    main.py
+    one.py
+    two.py
 ```
 
 ### Preferable, if possible
