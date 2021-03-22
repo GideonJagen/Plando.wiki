@@ -1,5 +1,9 @@
 Welcome to the Kandidatarbete wiki!
 
+
+## Cloning the repo
+In order to clone the repo, you can use [the following guide as a reference](https://docs.github.com/en/github/using-git/which-remote-url-should-i-use).
+
 ## Requirements
 Ensure that you have all requirements installed, if you like you can run: `pip install -r requirements.txt`
 Or if you do not wish to install it on the entire system, you can install it in a venv for the project instead.
