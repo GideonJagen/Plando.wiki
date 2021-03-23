@@ -6,6 +6,7 @@ In order to clone the repo, you can use [the following guide as a reference](htt
 
 ## Requirements
 Ensure that you have all requirements installed, if you like you can run: `pip install -r requirements.txt`
+### VENV
 Or if you do not wish to install it on the entire system, you can install it in a venv for the project instead.
 You can follow [this link (realpython.com)](https://realpython.com/python-virtual-environments-a-primer/) for a guide on how to setup a python venv.
 
